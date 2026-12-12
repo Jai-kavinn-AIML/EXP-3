@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | jai kavinn.J.S| **Reg. No.:** |26009844 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |12/12/2026 | **Batch / Section:** | 26ODJ102|
 
 ---
 
@@ -46,40 +46,27 @@ To control the status of the given lamp by using two-way switches.
 ## A. DIRECT CONNECTION
 
 ### Circuit diagram
+<img width="1140" height="500" alt="image" src="https://github.com/user-attachments/assets/af7e49b9-0bb8-44f7-8c35-d5dc1ae81f6e" />
+<img width="1199" height="1600" alt="image" src="https://github.com/user-attachments/assets/46aabacb-6c60-4769-a426-0e9cae4ffff6" />
 
-*[ Insert the direct connection circuit diagram here ]*
 
-**Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
-
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d8491dd3-5772-4bb9-80a4-a82f50844122" />
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
+<img width="1117" height="502" alt="image" src="https://github.com/user-attachments/assets/162c59e7-5bd0-4073-b773-ec4a26741955" />
+<img width="1195" height="1600" alt="image" src="https://github.com/user-attachments/assets/826ebc68-2d05-4703-aa34-dfdc52e1cfe1" />
 
-*[ Insert the cross connection circuit diagram here ]*
 
-**Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
+<img width="1231" height="1600" alt="image" src="https://github.com/user-attachments/assets/60c8d1e2-45ea-4283-9802-93c2ab05f1c0" />
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
 ## SIMULATION USING PROTEUS
 
